@@ -8,3 +8,5 @@ wheels/
 
 # Virtual environments
 .venv
+vosk-model-en-us-0.22-lgraph
+# Load Vosk model (download and unzip from https://alphacephei.com/vosk/models)
