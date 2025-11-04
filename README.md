@@ -1,0 +1,2 @@
+# Jarvis : AI chatbot and voice assistant
+* A command line AI assistant which also works as voice assistant , taking voice and text inputs and giving respective outputs. An implementation of langchain framework , get started by cloning the project and tuning api keys for best results.   
